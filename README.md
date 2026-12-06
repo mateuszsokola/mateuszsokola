@@ -7,4 +7,4 @@ I’ve spent my career on early engineering teams, building things before they b
 * **HTC × Digital River** - Co-created the app store for the HTC Vive VR headset, letting users install apps without taking their headsets off.
 * **RedTube** - Back in 2014, watching videos on the web meant installing Adobe Flash Player. So I built an HTML5 video player for one of the world’s highest-traffic adult streaming platforms (3–5M daily viewers).
 
-📧 You can find my email on my [website](https://mateu.sh/).
+📥 You can find my email on my [website](https://mateu.sh/).
