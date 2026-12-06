@@ -1,18 +1,10 @@
-### Mateush, here.
+I’m a developer based in Dubai, currently working at **[stakefish](https://github.com/stakefish)**, a crypto staking company founded by [Chun Wang](https://x.com/satofishi).
 
-I'm a jack of all trades because I like learning and trying new things.
+I’ve spent my career on early engineering teams, building things before they became mainstream. I’ve been working on AI since 2017.
 
-**Tech I work with:**
-* Python and JavaScript — my main tools, use them daily.
-* Solidity — writing staking apps and smart contracts for [@stakefish](https://github.com/stakefish).
-* Java, Go — know my way around the basics.
-* Rust — did one project, and it's pretty cool.
-* AWS — I can build and ship full apps on my own using CloudFormation & CDK. Wouldn't say I love it, but I get things done.
+* **AIQ × G42** - The sixth hire on the team starting AIQ. Built its first AI products for oil and gas, including a [Jev](https://en.wikipedia.org/wiki/Jev_(AI_model))-like decision model for classifying drilling operations. This was back in 2019.
+* **Radar Cyber Security** - Core engineer on an AI cybersecurity platform helping small businesses detect breaches and data leaks. Because you probably want to know when the front-desk computer suddenly starts uploading documents to an unknown server from North Korea.
+* **HTC × Digital River** - Co-created the app store for the HTC Vive VR headset, letting users install apps without taking their headsets off.
+* **RedTube** - Back in 2014, watching videos on the web meant installing Adobe Flash Player. So I built an HTML5 video player for one of the world’s highest-traffic adult streaming platforms (3–5M daily viewers).
 
-**A few facts:**
-* I'm based in Dubai but I'm a digital nomad, kinda.
-* I hate commuting, but I've got a good remote job, and that makes me happy.
-* I built an online course on [building the 2048 game in React & Next.js](https://www.udemy.com/course/2048-in-react-and-nextjs/?referralCode=AC3FD6336BAB9C402106) - it had its moments but now almost nobody is watching it.
-
----
-PS. Sometimes I write tutorials and record screencasts. Whenever I do, I publish the code here.
+📧 You can find my email on my [website](https://mateu.sh/).
